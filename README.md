@@ -5,6 +5,7 @@ R code and data for a multispecies size-spectrum model (mizer) of 13 nearshore f
 The code reproduces every table and figure in the paper:
 
 > Ullah, H. (2026). Fishers' knowledge drives a size-spectrum model of a data-poor tropical small-scale fishery: management options for the northern Bay of Bengal. *Fisheries Management and Ecology*. [DOI]
+> Archived code and data: Ullah, H. (2026). *Size-spectrum model of the northern Bay of Bengal small-scale fishery* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24833401
 
 ## Requirements
 
