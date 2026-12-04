@@ -1,0 +1,8 @@
+name,effort,season_ref,season_all,season_hilsa,mesh
+Business-as-usual,bau,2020,1,1,0
+Stable effort,stable,2020,1,1,0
+Effort reduction,reduce,2020,1,1,0
+Larger mesh,stable,2020,1,1,1
+Longer closures,stable,2020,0.85,1,0
+Extended hilsa ban,stable,2020,1,0.8,0
+No bans (2000 season),stable,2000,1,1,0

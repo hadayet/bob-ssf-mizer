@@ -1,0 +1,14 @@
+Group,Representative species,Share of group landings (%),W_inf (g),W_inf source,W_mat (g),W_mat source,K (yr-1),K source,beta,sigma,Feeding guild,Habitat,M target (yr-1),M basis,F/M target,Assessment species
+Hilsa,Tenualosa ilisha,100.0,1900.0,B,300.0,B,0.8,B,100000,2.0,planktivore,pelagic,1.03,published,1.96,Tenualosa ilisha
+Bombay duck,Harpadon nehereus,100.0,248.0,B,32.0,R,0.88,B,100,1.3,piscivore,demersal,1.2,published,1.55,Harpadon nehereus
+Sardine,Sardinella fimbriata,,56.0,D,18.0,D,1.2,A,50000,2.0,planktivore,pelagic,1.8,1.5 × K,1.4,Sardinella fimbriata
+Anchovy,Coilia dussumieri,92.0,10.4,B,2.6,B,1.3,B,10000,2.0,planktivore,pelagic,1.95,1.5 × K,1.8,Coilia dussumieri
+Pomfret,Pampus argenteus,67.0,900.0,D,160.0,D,0.5,D,10000,2.0,planktivore,pelagic,0.65,M/K × K,2.7,Pampus argenteus
+Herrings,Ilisha megaloptera,59.0,460.0,P,125.0,P,0.88,P,1000,2.0,planktivore,pelagic,1.08,M/K × K,2.0,Ilisha filigera
+Mackerels tunas,Euthynnus affinis,86.0,4900.0,R,1500.0,R,0.65,R,100,1.3,piscivore,pelagic,0.81,M/K × K,1.75,Euthynnus affinis
+Drums croakers,Otolithoides pama,46.0,680.0,D,100.0,D,0.7,R,200,1.6,benthic,demersal,1.26,M/K × K,1.7,Otolithoides pama
+Ribbon fish,Eupleurogrammus muticus,91.0,420.0,D,110.0,D,0.78,R,100,1.3,piscivore,pelagic,1.15,published,2.0,Lepturacanthus savala (F/M); E. muticus (M)
+Threadfins,Polynemus paradiseus,75.0,134.0,D,25.0,D,0.58,R,200,1.6,benthic,demersal,1.3,published,2.57,Polynemus paradiseus
+Whitings,Sillaginopsis panijus,100.0,390.0,R,40.0,B,0.6,A,200,1.6,benthic,demersal,0.9,1.5 × K,1.80*,
+Sea catfish,Arius gagora,77.0,100.0,D,25.0,D,0.87,P,200,1.6,benthic,demersal,1.3,1.5 × K,1.80*,
+Snappers,Lutjanus malabaricus,98.0,6500.0,R,1500.0,R,0.16,P,100,1.3,piscivore,demersal,0.24,published,1.46,Lutjanus johnii

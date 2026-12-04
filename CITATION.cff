@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Size-spectrum model of the northern Bay of Bengal small-scale fishery"
+authors:
+  - family-names: "Ullah"
+    given-names: "Hadayet"
+    orcid: "https://orcid.org/0000-0002-3034-8089"
+license: MIT
+repository-code: "https://github.com/hadayet/bob-ssf-mizer"
+preferred-citation:
+  type: article
+  title: "Fishers' knowledge drives a size-spectrum model of a data-poor tropical small-scale fishery: management options for the northern Bay of Bengal"
+  authors:
+    - family-names: "Ullah"
+      given-names: "Hadayet"
+      orcid: "https://orcid.org/0000-0002-3034-8089"
+  journal: "Fisheries Management and Ecology"
+  year: 2026

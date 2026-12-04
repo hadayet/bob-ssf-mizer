@@ -1,0 +1,14 @@
+species,assessed_species,relation,FM,M,FM_source,M_source
+Hilsa,Tenualosa ilisha,same species,1.96,1.03,"Alam et al. (2021), TropFishR: F 2.02, M 1.03",Alam et al. (2021)
+Bombay_duck,Harpadon nehereus,same species,1.55,1.20,"Alam, Liu, Schneider, et al. (2022), TropFishR: F 1.86, M 1.20","Alam, Liu, Schneider, et al. (2022)"
+Sardine,Sardinella fimbriata,same species,1.4,,"Barman et al. (2021), LBB",1.5 x K
+Anchovy,Coilia dussumieri,same species (92% of group),1.8,,"Alam, Liu, Rashed-Un-Nabi, et al. (2022), LBB",1.5 x K
+Pomfret,Pampus argenteus,same species,2.7,0.65,"Al-Mamun et al. (2021), LBB",M/K 1.29 (same study) x model K
+Herrings,Ilisha filigera,congener proxy (group is 59% I. megaloptera),2.0,1.08,"Al-Mamun et al. (2021), LBB",M/K 1.23 (same study) x model K
+Mackerels_tunas,Euthynnus affinis,"same species (replaces S. guttatus, 0.9% of group)",1.75,0.81,"Kasim & Mohan (2009): F 3.09, M 1.77",M/K 1.25 (same study) x model K
+Drums_croakers,Otolithoides pama,same species,1.7,1.26,"Sultana et al. (2022), LBB",M/K 1.8 (same study) x model K
+Ribbon_fish,Lepturacanthus savala (F/M); E. muticus (M),family proxy for F/M; same species for M,2.0,1.15,"Al-Mamun et al. (2021), LBB, Lepturacanthus savala","Rizvi et al. (2003), Eupleurogrammus muticus"
+Threadfins,Polynemus paradiseus,"same species (replaces L. indicum, 0.1% of group)",2.57,1.3,"Rashed-Un-Nabi et al. (2007): E 0.72, F/M = E/(1 - E)",Mustafa et al. (2021)
+Whitings,,none,,,None: median of the other groups,1.5 x K
+Sea_catfish,,none,,,None: median of the other groups,1.5 x K
+Snappers,Lutjanus johnii,congener proxy (group is 98% L. malabaricus),1.46,0.24,"Barua et al. (2023), Lutjanus johnii: F 0.35, M 0.24",Barua et al. (2023)
