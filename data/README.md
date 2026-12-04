@@ -49,3 +49,5 @@ Table 1 of the paper (copied to `output/paper/` by stage 5).
 ## References
 
 Ullah, H., Wahab, M. A., Rahman, M. J., Al Mamun, S. N., Kumar, U., Rahman, M. A., Souhardya, S. M., Kabir, I. E., Hussain, M., Rahman, M. B., & Chishty, S. M. S. U. H. (2023). Local ecological knowledge can support improved management of small-scale fisheries in the Bay of Bengal. *Frontiers in Marine Science*, 10, 974591. https://doi.org/10.3389/fmars.2023.974591
+
+Archived code and data: Ullah, H. (2026). *Size-spectrum model of the northern Bay of Bengal small-scale fishery* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24833401
